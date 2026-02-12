@@ -1,0 +1,36 @@
+ID: BR001
+
+Title: 401 Unauthorized – Provided API key reqres-free-v1 is invalid for POST /api/register
+
+Priority: High
+
+Severity: Blocker
+
+Precondition:
+Header x-api-key: reqres-free-v1 configured at collection level 
+Endpoint: https://reqres.in/api/register
+
+Steps:
+1.	Open Postman
+2.	Create a POST request to https://reqres.in/api/register
+3.	Add JSON body
+4.	Click send
+
+Expected result: 200 OK
+User is registered
+
+Actual result: 401 Unauthorized
+Response contains:
+context: "invalid_key"
+
+Test data:
+JSON :
+{
+  "username": "George.Bluth",
+  "email": "george.bluth@reqres.in",
+  "password": "Test123"
+}
+
+Attachment: log file, collection.json
+
+Envitonment:  Postman for Windows Desktop, Version 11.84.3

@@ -1,0 +1,305 @@
+﻿ID,Summary,Precondition,Step №,Test step,Expected result
+TC001,Complete Google account registration with valid data in mandatory fields,Registration form is opened ,1,Enter valid First name,
+,,,2,Leave the Last name field empty (optional),No validation error is displayed
+,,,3,Click on the Next button,The user proceeds to the next registration step
+,,,4,Choose Month from dropdown menu ,The dropdown list with available month is displayed
+,,,5,Enter valid Day,
+,,,6,Enter valid Year,
+,,,7,Choose Gender from dropdown menu ,The dropdown list with available gender is displayed
+,,,8,Click on the Next button,The user proceeds to the next registration step
+,,,9,Choose the appropriate email address,
+,,,10,Click on the Next button,The user proceeds to the next registration step
+,,,11,Enter valid password,
+,,,12,Re-enter valid password in the Confirm field,
+,,,13,Click on the Next button,The user proceeds to the next registration step
+,,,14,Enter valid phone number,
+,,,15,Click on the Next button,The user proceeds to the next registration step
+,,,16,Enter the 6-digit code that was sent to your phone number,
+,,,17,Click on the Next button,The user proceeds to the next registration step
+,,,18,Click on the Accept button,The user account is created and ready to use
+,,,,,
+TC002,Complete Google account registration with mandatory and optional fileds and valid data,Registration form is opened ,1,Enter valid First name,
+,,,2,Enter valid Last name,
+,,,3,Click on the Next button,The user proceeds to the next registration step
+,,,4,Choose Month from dropdown menu ,The dropdown list with available month is displayed
+,,,5,Enter valid Day,
+,,,6,Enter valid Year,
+,,,7,Choose Gender from dropdown menu ,The dropdown list with available gender is displayed
+,,,8,Click on the Next button,The user proceeds to the next registration step
+,,,9,Click on create your own Gmail address radio button,The custom email input field appears and becomes editable
+,,,10,Enter your own gmail address,
+,,,11,Click on the Next button,The user proceeds to the next registration step
+,,,12,Enter valid password,
+,,,13,Re-enter valid password in the Confirm field,
+,,,14,Click on the Next button,The user proceeds to the next registration step
+,,,15,Enter valid phone number,
+,,,16,Click on the Next button,The user proceeds to the next registration step
+,,,17,Enter the 6-digit code that was sent to your phone number,
+,,,18,Click on the Next button,The user proceeds to the next registration step
+,,,19,Click on the Accept button,The user account is created and ready to use
+,,,,,
+,,,1,Leave the Last name field empty (optional),
+TC003,Verify that the handling of spaces in the First name field,Registration form is opened ,2,Enter spaces at the beginning of the First name,
+,,,3,Click on the Next button,The user proceeds to the next registration step
+,,,4,Enter spaces in the middle of the First name,
+,,,5,Click on the Next button,The user proceeds to the next registration step
+,,,6,Enter spaces at the end of the First name,
+,,,7,Click on the Next button,The user proceeds to the next registration step
+,,,,,
+TC004,Verify that an error message is displayed when enter only spaces the First name field,Registration form is opened ,1,Enter only spaces in the First name field,
+,,,2,Leave the Last name field empty (optional),
+,,,3,Click on the Next button,An error message is displayed
+,,,,,
+TC005,Verify that an error message is displayed when leaving the First name field empty,Registration form is opened ,1,Leave the First name field empty,
+,,,2,Leave the Last name field empty (optional),
+,,,3,Click on the Next button,An error message is displayed
+,,,,,
+TC006,Verify that an error message is displayed when only numbers are entered in the First name field,Registration form is opened ,1,Enter only numbers in the First name field,
+,,,2,Leave the Last name field empty (optional),
+,,,3,Click on the Next button,An error message is displayed
+,,,,,
+TC007,Verify that an error message is displayed when the First name with special characters are entered in the First name field,Registration form is opened ,1,Enter special characters in the First name field,
+,,,2,Leave the Last name field empty (optional),
+,,,3,Click on the Next button,An error message is displayed
+,,,,,
+TC007,Verify that the First name field allows names with a hyphen,Registration form is opened ,1,Enter a name with a hyphen,
+,,,2,Leave the Last name field empty (optional),
+,,,3,Click on the Next button,The user proceeds to the next registration step
+,,,,,
+TC008,Verify that the First name field allows names with an apostrophe,Registration form is opened ,1,Enter a name with an apostrophe,
+,,,2,Leave the Last name field empty (optional),
+,,,3,Click on the Next button,The user proceeds to the next registration step
+,,,,,
+TC009,Verify that the First name field accept  Unicode characters,Registration form is opened ,1,Enter a name with Unicode characters,
+,,,2,Leave the Last name field empty (optional),
+,,,3,Click on the Next button,The user proceeds to the next registration step
+,,,,,
+TC010,Verify that an error message is displayed when the First name is shorter than minimum length,Registration form is opened ,1,Enter a name shorter than minimum length,
+,,,2,Leave the Last name field empty (optional),
+,,,3,Click on the Next button,An error message is displayed
+,,,,,
+TC011,Verify that the First name field accepts a name equal to the minimum length,Registration form is opened ,1,Enter a name equal to the minimum length,
+,,,2,Leave the Last name field empty (optional),
+,,,3,Click on the Next button,The user proceeds to the next registration step
+,,,,,
+TC012,Verify that the First name field accepts a name equal to the maximum length,Registration form is opened ,1,Enter a name equal to the maximum length,
+,,,2,Leave the Last name field empty (optional),
+,,,3,Click on the Next button,The user proceeds to the next registration step
+,,,,,
+TC013,Verify that an error message is displayed when the First name is longer than maximum length,Registration form is opened ,1,Enter a name longer than maximum length,
+,,,2,Leave the Last name field empty (optional),
+,,,3,Click on the Next button,An error message is displayed
+,,,,,
+TC014,Verify that an error message is displayed when only numbers are entered in the Last name field,Registration form is opened ,1,Enter only numbers in the Last name field,
+,,,2,Enter a valid name in the First name field ,
+,,,3,Click on the Next button,An error message is displayed
+,,,,,
+TC015,Verify that an error message is displayed when the Last name with special characters are entered in the First name field,Registration form is opened ,1,Enter special characters in the Last name field,
+,,,2,Enter a valid name in the First name field ,
+,,,3,Click on the Next button,An error message is displayed
+,,,,,
+TC016,Verify that an error message is displayed when the Last name is shorter than minimum length,Registration form is opened ,1,Enter Last name shorter than minimum length,
+,,,2,Enter a valid name in the First name field ,
+,,,3,Click on the Next button,An error message is displayed
+,,,,,
+TC017,Verify that an error message is displayed when the Last name is longer than maximum length,Registration form is opened ,1,Enter Last name longer than maximum length,
+,,,2,Enter a valid name in the First name field ,
+,,,3,Click on the Next button,An error message is displayed
+,,,,,
+TC018,Enter valid basic information,Registration form is opened ,1,Select a month from the Month dropdown list,The name of month is visible in the Month field
+,,The previous registration step is completed with valid data,2,Enter a valid day in the Day field,The entered day is displayed in the Day field
+,,,3,Enter a valid year in the Year field,The entered year is displayed in the Year field
+,,,4,Select a gender from the Gender dropdown list,The gender is visible in the Gender field
+,,,,,
+TC019,Verify that the selected month can changed,Registration form is opened ,1,Fill all other fields with valid data,
+,,The previous registration step is completed with valid data,2,Open the Month dropdown list,
+,,,3,Select a month from the Month dropdown list,
+,,,4,Open the Month dropdown list again,
+,,,5,Select another month from the Month dropdown list,The selected month is updated and the new value is displayed in the Month field
+,,,,,
+TC020,Verify that the user can navigate the Month dropdown options using keyboard,Registration form is opened ,1,Fill all other fields with valid data,
+,,The previous registration step is completed with valid data,2,Press Tab until the Month dropdown field is focused,
+,,,3,Press Enter to open the dropdown,
+,,,4,Use the Arrow keys to navigate through the month option,
+,,,5,Press Enter to select the month,The selected month is displayed in the Month field
+,,,,,
+TC021,Verify that the Month dropdown closes by clicking outside of the dropdown area,Registration form is opened ,1,Fill all other fields with valid data,
+,,The previous registration step is completed with valid data,2,Open the Month dropdown list,
+,,,3,Click anywhere outside the dropdown list to close it,The dropdown list is closed
+,,,,,
+TC022,Verify that an error message is displayed when a future year is entered in the Year field,Registration form is opened ,1,Fill all other fields with valid data,
+,,The previous registration step is completed with valid data,2,Enter the future year in the Year field,
+,,,3,Click on the Next button,An error message is displayed
+,,,,,
+TC023,Verify that an error message is displayed when an invalid year is entered in the Year field,Registration form is opened ,1,Fill all other fields with valid data,
+,,The previous registration step is completed with valid data,2,Enter the year BC in the Year field,
+,,,3,Click on the Next button,An error message is displayed
+,,,,,
+TC024,Verify that an error message is displayed when letters are entered in the Year field,Registration form is opened ,1,Fill all other fields with valid data,
+,,The previous registration step is completed with valid data,2,Enter  letters in the Year field,
+,,,3,Click on the Next button,An error message is displayed
+,,,,,
+TC025,Verify that an error message is displayed when special characters are entered in the Year field,Registration form is opened ,1,Fill all other fields with valid data,
+,,The previous registration step is completed with valid data,2,Enter special characters in the Year field,
+,,,3,Click on the Next button,An error message is displayed
+,,,,,
+TC026,Verify that an error message is displayed when a non-existent day is entered in the Day field,Registration form is opened ,1,Fill all other fields with valid data,
+,,The previous registration step is completed with valid data,2,Enter non-existent day in the Day field,
+,,,3,Click on the Next button,An error message is displayed
+,,,,,
+TC027,Verify that an error message is displayed when letters day are entered in the Day field,Registration form is opened ,1,Fill all other fields with valid data,
+,,The previous registration step is completed with valid data,2,Enter letters in the Day field,
+,,,3,Click on the Next button,An error message is displayed
+,,,,,
+TC028,Verify that an error message is displayed when special characters day are entered in the Day field,Registration form is opened ,1,Fill all other fields with valid data,
+,,The previous registration step is completed with valid data,2,Enter special characters in the Day field,
+,,,3,Click on the Next button,An error message is displayed
+,,,,,
+TC029,Verify that gender can be changed the selected Gender ,Registration form is opened ,1,Fill all other fields with valid data,
+,,The previous registration step is completed with valid data,2,Open the Gender dropdown list,
+,,,3,Select a gender from the Gender dropdown list,
+,,,4,Open the Gender dropdown list again,
+,,,5,Select another gender from the Gender dropdown list,The selected gender is updated and the new value is displayed in the Gender field
+,,,5,Click on the Next button,
+,,,,,
+TC030,Verify that the user can navigate the Gender dropdown options using keyboard,Registration form is opened ,1,Fill all other fields with valid data,
+,,The previous registration step is completed with valid data,2,Press Tab until the Gender dropdown field is focused,
+,,,3,Press Enter to open the dropdown,
+,,,4,Use the Arrow keys to navigate through the gender option,
+,,,5,Press Enter to select the gender,The selected gender is displayed in the Gender field
+,,,6,Click on the Next button,
+,,,,,
+TC031,Verify that the Gender dropdown closes by clicking outside of the dropdown area,Registration form is opened ,1,Fill all other fields with valid data,
+,,The previous registration step is completed with valid data,2,Open the Gender dropdown list,
+,,,3,Click anywhere outside the dropdown list to close it,The dropdown list is closed
+,,,4,Click on the Next button,
+,,,,,
+TC032,Select an username option by clickin on radio button.,Registration form is opened ,1,Select a username from the appropriate list,
+,,The previous registration step is completed with valid data,2,Click on the Next button,The user proceeds to the next registration step
+,,,,,
+TC033,Verify that the user can create a custom username and proceed to the next step,Registration form is opened ,1,"Click the ""Create your own Gmail address"" radio button",The Username field is displayed and active
+,,The previous registration step is completed with valid data,2,Enter a valid username in the Username field,The entered username is displayed in the Username field
+,,,3,Click on the Next button,The user proceeds to the next registration step
+,,,,,
+TC034,Verify that an error message is displayed when the username contains only numbers,Registration form is opened ,1,"Click the ""Create your own Gmail address"" radio button",The Username field is displayed and active
+,,The previous registration step is completed with valid data,2,Enter only numbers in the Username field,
+,,,3,Click on the Next button,An error message is displayed
+,,,,,
+TC035,Verify that an error message is displayed when the username is shorter than minimum length,Registration form is opened ,1,"Click the ""Create your own Gmail address"" radio button",The Username field is displayed and active
+,,The previous registration step is completed with valid data,2,Enter Username shorter than minimum length,
+,,,3,Click on the Next button,An error message is displayed
+,,,,,
+TC036,Verify that an error message is displayed when username is longer than maximum length ,Registration form is opened ,1,"Click the ""Create your own Gmail address"" radio button",The Username field is displayed and active
+,,The previous registration step is completed with valid data,2,Enter Username longer than maximum length,
+,,,3,Click on the Next button,An error message is displayed
+TC037,Verify that the Username field accepts a username equal to the maximum length,Registration form is opened ,1,"Click the ""Create your own Gmail address"" radio button",The Username field is displayed and active
+,,The previous registration step is completed with valid data,2,Enter Username equal to the maximum length,
+,,,3,Click on the Next button,The user proceeds to the next registration step
+,,,,,
+TC038,Verify that the Username field accepts a username equal to the minimum length,Registration form is opened ,1,"Click the ""Create your own Gmail address"" radio button",The Username field is displayed and active
+,,The previous registration step is completed with valid data,2,Enter Username equal to the minimum length,
+,,,3,Click on the Next button,The user proceeds to the next registration step
+,,,,,
+TC039,Verify that an error message is displayed when an existing username is entered,Registration form is opened ,1,"Click the ""Create your own Gmail address"" radio button",The Username field is displayed and active
+,,The previous registration step is completed with valid data,2,Enter Username that was already registrated,
+,,,3,Click on the Next button,An error message is displayed
+,,,,,
+TC040,Verify that an error message is displayed when the confirm password is empty,Registration form is opened ,1,Enter valid password,
+,,The previous registration step is completed with valid data,2,Leave the Confirm field empty,
+,,,3,Click on the Next button,An error message is displayed
+,,,,,
+TC041,Verify that an error message is displayed when the password is shorter than the minimum length,Registration form is opened ,1,Enter password shorter than minimum length,
+,,The previous registration step is completed with valid data,2,Click on the Next button,An error message is displayed
+,,,,,
+TC042,Verify that the Password field accepts a password equal to the minimum length,Registration form is opened ,1,Enter password equal to the minimum length,
+,,The previous registration step is completed with valid data,2,Click on the Next button,The user proceeds to the next registration step
+,,,,,
+TC043,Verify that an error message is displayed when the password is longer than the maximum length,Registration form is opened ,1,Enter password longer than the maximum length,
+,,The previous registration step is completed with valid data,2,Click on the Next button,An error message is displayed
+,,,,,
+TC044,Verify that the Password field accepts a password equal to the maximum length,Registration form is opened ,1,Enter password equal to the maximum length,
+,,The previous registration step is completed with valid data,2,Click on the Next button,The user proceeds to the next registration step
+,,,,,
+TC045,Verify that an error message is displayed when password and confirm password do not match,Registration form is opened ,1,Enter valid password,
+,,The previous registration step is completed with valid data,2,Enter another valid password in the Confirm field,
+,,,3,Click on the Next button,An error message is displayed
+,,,,,
+TC046,Verify that an error message is displayed when only spaces are entered in the password field,Registration form is opened ,1,Enter only spaces in the Password field,
+,,The previous registration step is completed with valid data,2,Click on the Next button,An error message is displayed
+,,,,,
+TC047,Verify that copy-paste works and password visibility can be toggled using the “Show password” option,Registration form is opened ,1,Enter valid password,
+,,The previous registration step is completed with valid data,2,Copy the password value (Ctrl + c),
+,,,3,Focus on the Confirm password field,
+,,,4,Paste the copied value (Ctrl + v),
+,,,5,"Click the ""Show password"" checkbox",The password and confirm password values become visible
+,,,6,Compare value in the Password and Confirm password fields,The displayed values match the entered password
+,,,7,Click on the Next button,The user proceeds to the next registration step
+,,,,,
+TC048,Verify that the system prompts the user to choose a stronger password when a weak password is entered,Registration form is opened ,1,Enter a valid simple password,
+,,The previous registration step is completed with valid data,2,Click on the Next button,An error message is displayed
+,,,,,
+TC049,Verify that password values are masked in the Password and Confirm password fields,Registration form is opened ,1,Enter a valid password in the Password field,The entered characters are hidden and displayed as masked symbols
+,,The previous registration step is completed with valid data,2,Re-enter Confirm password in the Confirm field,The entered characters are hidden and displayed as masked symbols
+,,,,,
+TC050,Enter a valid phone number,Registration form is opened ,1,Enter a valid phone number,
+,,The previous registration step is completed with valid data,2,Click on the Next button,The verification code is sent on the entered phone number
+,,,,,
+TC051,Verify that the user can proceed after entering a valid phone number with a country code,Registration form is opened ,1,Enter a valid phone number with a country code,
+,,The previous registration step is completed with valid data,2,Click the Next button,The verification code is sent on the entered phone number
+,,,,,
+TC052,Verify that an error message is displayed when the phone number field is empty,Registration form is opened ,1,Leave phone number field empty,
+,,The previous registration step is completed with valid data,2,Click the Next button,An error message is displayed
+,,,,,
+TC053,Verify that an error message is displayed when the phone number is shorter than the minimum length,Registration form is opened ,1,Enter phone number shorter than minimum length,
+,,The previous registration step is completed with valid data,2,Click the Next button,An error message is displayed
+,,,,,
+TC054,Verify that an error message is displayed when the phone number is longer than the maximum length,Registration form is opened ,1,Enter phone number longer than the maximum length,
+,,The previous registration step is completed with valid data,2,Click the Next button,An error message is displayed
+,,,,,
+TC055,Verify that the country code can be selected from the dropdown,Registration form is opened ,1,Click the country code dropdown list,
+,,The previous registration step is completed with valid data,2,Select a country code from the dropdown list,The selected country code is displayed in the phone number field.
+,,,,,
+TC056,Verify that a verification code is sent to the entered phone number,Registration form is opened ,1,Wait for the verification code SMS to be received,
+,,The previous registration step is completed with valid data,2,Enter the received 6-digit verification code,
+,,,3,Click the Next button,The verification code is accepted and the user proceeds to the next registration step
+,,,,,
+TC057,Verify that an error message is displayed when the verification code is expired,Registration form is opened ,1,Enter the expired 6-digit verification code,
+,,The previous registration step is completed with valid data,2,Click the Next button,An error message is displayed
+,,,,,
+TC058,Verify that the user can request a new verification code,Registration form is opened ,1,Click the Re-send verification code button,The new verification code is sent on the phone number
+,,The previous registration step is completed with valid data,2,Enter the received 6-digit verification code,
+,,,3,Click the Next button,The verification code is accepted and the user proceeds to the next registration step
+,,,,,
+TC059,Verify that the verification code field accepts only  six digits,Registration form is opened ,1,Enter the received 5-digit verification code,
+,,The previous registration step is completed with valid data,2,Click the Next button,An error message is displayed
+,,,3,Enter the received 7-digit verification code,
+,,,4,Click the Next button,An error message is displayed
+,,,,,
+TC060,Verify that the registration page is usable and displays appropriately in mobile and tablet browsers,The registration page URL is available and accessible,1,Change dimensions to mobile view,The layout adapts to the mobile screen
+,,Open Devtools and change dimensions,2,Observe the registration page,"All elements are visible, readable, and clickable"
+,,,3,Change dimensions to tablet view,The layout adapts to the tablet screen
+,,,4,Observe the registration page,"All elements are visible, readable, and clickable"
+,,,,,
+TC061,Verify that an informational pop-up window is displayed when clicking the help link,Registration form is opened ,1,Click the help link,The pop-up window is opened
+,,The previous registration step is completed with valid data.,2,Observe the displayed pop-up window,An informational pop-up is displayed with details
+,,The Basic information page is opened,,,
+,,,,,
+TC062,Verify that the page maintains readability and usability at various zoom levels,Registration form is opened ,1,Set the browser zoom level to 150%,The page layout remains usable
+,,,2,Set the browser zoom level to 200%,No content overlaps or is cut off
+,,,3,Set the browser zoom level to 70%,All elements remain visible and readable
+,,,4,Set the browser zoom level to 50%,All buttons and fields remain accessible
+,,,,,
+TC063,Verify that the placeholder text moves above the field and becomes a label when the user starts typing,Registration form is opened ,1,Observe the First name field,The first name field has placeholder text 
+,,,2,Click on the First name field,"The field is active, and placeholder text becomes a label"
+,,,,,
+TC064,Verify that the registration page works correctly under low load,Registration form is opened ,1,Configure 10 concurrent virtual users,
+,,Load testing tool is available,2,Perform basic actions on the page,
+,,,3,Monitor system behavior and response time,"The page remains responsive, no errors occur, and all functionality works"
+,,,,,
+TC065,Verify that the registration page remains stable and responsive under medium load,Registration form is opened ,1,Configure 100 concurrent virtual users,
+,,Load testing tool is available,2,Perform basic actions on the page,
+,,,3,Monitor system behavior and response time,"The page remains responsive, no errors occur, and all functionality works"
+,,,,,
+TC066,Verify that the registration page remains stable and performs correctly under peak load,Registration form is opened ,1,Configure 1000 concurrent virtual users,
+,,Load testing tool is available,2,Perform basic actions on the page,
+,,,3,Monitor system behavior and response time,"The page remains responsive, no errors occur, and all functionality works"
